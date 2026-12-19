@@ -14,7 +14,7 @@ O agente só lê: nunca edita arquivos. As regras do seu design system são prio
 
 | Etapa | O que acontece |
 | --- | --- |
-| Leitura | O texto de cada página do PDF e os capítulos (pelo sumário interno). Capa, direitos autorais, sumário e índice são pulados. |
+| Leitura | O texto de cada página do PDF e os capítulos (pelo sumário interno). |
 | Trechos | Pedaços de ~600 palavras, sem cortar frase, com ~90 palavras de sobreposição. |
 | Embeddings | Modelo local `multilingual-e5-small` (384 números por trecho; português e inglês). |
 | Armazenamento | PostgreSQL com pgvector (um branch do Neon, por exemplo). |
@@ -22,7 +22,7 @@ O agente só lê: nunca edita arquivos. As regras do seu design system são prio
 
 ## Direitos autorais (importante)
 
-Este repositório **não contém livros**, nem texto extraído, trechos ou vetores deles. Você usa os seus próprios PDFs, e eles ficam só no seu computador e no seu banco. A pasta de livros e `*.pdf` estão no `.gitignore`. Não publique o conteúdo dos livros.
+Este repositório **não contém livros**, nem texto extraído, trechos ou vetores deles. Você usa os seus próprios PDFs, e eles ficam só no seu computador e no seu banco. A pasta de livros e `*.pdf` estão no `.gitignore`. Não publique o conteúdo dos livros!!!
 
 ## Como usar
 
@@ -43,8 +43,8 @@ Dica: escreva as perguntas de busca no idioma do livro (a maioria dos livros de 
 
 ## Limites
 
-- A qualidade do parecer depende dos livros que você ingerir.
-- Sem fonte para um apontamento, o agente escreve "Opinião sem fonte".
+- A qualidade do parecer depende dos livros que você adicionar.
+- Se não tiver fontes para um apontamento, o agente escreve "Opinião sem fonte".
 - Feito para uso pessoal e de estudo, não é um produto.
 
 ## Licença
