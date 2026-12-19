@@ -1,0 +1,22 @@
+# Dependências
+node_modules/
+
+# Segredos: só o .env.example vai para o GitHub
+.env
+.env.*
+!.env.example
+
+# Conteúdo dos livros e arquivos pessoais: NUNCA publicar
+*.pdf
+*.epub
+livros/
+obras.json
+telas.json
+sessao.json
+prints/
+pareceres/
+
+# Sistema
+.DS_Store
+Thumbs.db
+*.log

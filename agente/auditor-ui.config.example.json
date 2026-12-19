@@ -1,0 +1,43 @@
+{
+  "projeto": "Meu App",
+  "idioma_do_parecer": "português do Brasil",
+  "publico": "pessoa que está aprendendo: explique em linguagem simples",
+
+  "comando_busca": "npm --prefix ../auditor-ui-ux-rag run buscar -- \"{pergunta}\" --json",
+
+  "design_system": ["docs/DESIGN_SYSTEM.md"],
+  "checklist": "a seção de checklist do design system, se houver",
+  "mapa_de_telas": null,
+  "pasta_de_prints": "../auditor-ui-ux-rag/prints",
+
+  "prioridade": ["design_system", "WCAG", "guias de sistemas de design", "livros"],
+
+  "limites": {
+    "buscas": 8,
+    "apontamentos": 10,
+    "palavras_por_citacao": 25
+  },
+
+  "aspectos": [
+    "hierarquia visual",
+    "formulários",
+    "tabelas e listas",
+    "painéis e gráficos",
+    "cor e contraste",
+    "alvo de toque",
+    "texto e microcopy",
+    "estados vazio, carregando e erro",
+    "acessibilidade (teclado e leitor de tela)"
+  ],
+
+  "gravidades": {
+    "Crítico": "impede o uso",
+    "Importante": "atrapalha",
+    "Sugestão": "polimento"
+  },
+
+  "regras_extras": [
+    "Exemplo: nunca indicar algo só pela cor.",
+    "Exemplo: o separador de itens na interface é ' • '."
+  ]
+}

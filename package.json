@@ -1,0 +1,24 @@
+{
+  "name": "auditor-ui-ux-rag",
+  "version": "1.0.0",
+  "description": "Agente auditor de UI/UX para Claude Code, com RAG sobre os seus próprios livros de design",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "verificar": "node --env-file=.env src/verificar.js",
+    "criar-tabelas": "node --env-file=.env src/criar-tabelas.js",
+    "ingerir": "node --env-file=.env src/ingerir.js",
+    "buscar": "node --env-file=.env src/buscar.js",
+    "prints": "node --env-file=.env src/prints.js"
+  },
+  "dependencies": {
+    "@huggingface/transformers": "^4.3.2",
+    "pdfjs-dist": "^4.10.38",
+    "pg": "^8.23.1",
+    "playwright-core": "^1.65.2"
+  },
+  "engines": {
+    "node": ">=20.6"
+  }
+}
