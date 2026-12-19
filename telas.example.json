@@ -1,0 +1,11 @@
+{
+  "tamanhos": {
+    "pc": { "width": 1440, "height": 900 },
+    "celular": { "width": 390, "height": 844 }
+  },
+  "telas": {
+    "inicio": { "rota": "/" },
+    "entrar": { "rota": "/login", "semLogin": true },
+    "painel": { "rota": "/painel" }
+  }
+}
