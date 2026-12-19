@@ -1,6 +1,6 @@
 # auditor-ui-ux-rag
 
-Um agente de [Claude Code](https://claude.com/claude-code) que audita telas de uma interface contra as regras do **seu** design system e contra os **livros de UI/UX que você tem**. Cada apontamento cita obra, capítulo e página.
+Um agente que audita telas de uma interface, a partir de suas obras sobre design de interfaces.
 
 Nasceu num projeto pessoal como um exercício para aprender RAG na prática, e foi deixado configurável para servir a qualquer projeto.
 
